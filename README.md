@@ -1,16 +1,19 @@
-## Hi there 👋
+# 👋 Hello, I'm Woodying!
 
-<!--
-**woodying/woodying** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://img.shields.io/badge/kakaopay-FFEB00?style=for-the-badge&logo=kakaotalk&logoColor=black">
 
-Here are some ideas to get you started:
+### 🚀 Server Developer @ kakaopay
+카카오페이에서 백엔드 서버 개발자로 일하고 있습니다.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 🛠 **Core:** Java / Kotlin / Spring Boot / Distributed Systems
+* 🐈 **Hobby:** 집에서 고양이와 함께 코드 짜기
+
+---
+
+### 🚜 My Gitanimals Farm
+<a href="https://github.com/devxb/gitanimals">
+  <img src="https://render.gitanimals.org/farms/woodying" width="600" />
+</a>
+
+---
+*Love cats 🐈 and coding.*
