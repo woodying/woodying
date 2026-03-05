@@ -6,7 +6,7 @@
 카카오페이에서 백엔드 서버 개발자로 일하고 있습니다.
 
 * 🛠 **Core:** Java / Kotlin / Spring Boot / Distributed Systems
-* 🐈 **Hobby:** 집에서 고양이와 함께 코드 짜기
+* 🐈 **Hobby:** 고양이와 페어 프로그래밍
 
 ---
 
