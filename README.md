@@ -1,4 +1,4 @@
-# 👋 Hello, I'm Woodying!
+# Hi there! 👋
 
 <img src="https://img.shields.io/badge/kakaopay-FFEB00?style=for-the-badge&logo=kakaotalk&logoColor=black">
 
